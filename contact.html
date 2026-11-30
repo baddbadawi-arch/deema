@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact - Deema's Personal Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 aria-label="Deema's Personal Blog">𝒟ℯℯ𝓂𝒶'𝓈 𝒫ℯ𝓇𝓈ℴ𝓃𝒶𝓁 ℬ𝓁ℴℊ 🦢</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="posts.html">Posts</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="intro">
+            <h2 aria-label="Contact Me">𝒞ℴ𝓃𝓉𝒶𝒸𝓉 ℳℯ</h2>
+            <p>Feel free to get in touch with me!</p>
+        </div>
+
+        <section class="contact-section">
+   <form action="#" method="post">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required minlength="2" autocomplete="name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" required minlength="3">
+
+                <label for="topic">Topic:</label>
+                <select id="topic" name="topic" required>
+                    <option value="">Choose a topic</option>
+                    <option value="general">General Question</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Deema's Personal Blog</p>
+    </footer>
+
+</body>
+</html>
